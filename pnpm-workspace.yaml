@@ -3,16 +3,16 @@ allowBuilds:
   esbuild: true
   pnpm: false
 minimumReleaseAgeExclude:
-  - '@vue/compiler-core@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/compiler-dom@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/compiler-sfc@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/compiler-ssr@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/reactivity@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/runtime-core@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/runtime-dom@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/server-renderer@3.5.39 || 3.5.40 || 3.5.43'
-  - '@vue/shared@3.5.39 || 3.5.40 || 3.5.43'
-  - vue@3.5.39 || 3.5.40 || 3.5.43
+  - '@vue/compiler-core@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/compiler-dom@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/compiler-sfc@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/compiler-ssr@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/reactivity@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/runtime-core@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/runtime-dom@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/server-renderer@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - '@vue/shared@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47'
+  - vue@3.5.39 || 3.5.40 || 3.5.43 || 3.5.47
   - '@vuepress/plugin-theme-data@2.0.0-rc.138 || 2.0.0-rc.142'
   - '@vuepress/bundler-vite@2.0.0-rc.33'
   - '@vuepress/bundlerutils@2.0.0-rc.33'
